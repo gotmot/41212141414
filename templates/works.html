@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}Наши работы — Творческая студия{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <h1>Наши работы</h1>
+    <p class="intro">
+        Здесь собраны проекты, созданные участниками нашей студии.
+        Каждая работа — результат занятий, экспериментов и творческого поиска.
+    </p>
+</section>
+
+<section class="works-grid">
+    <article class="work-card">
+        <img src="{{ url_for('static', filename='img/work1.jpg') }}" alt="Панно «Городской закат»">
+        <h2>Панно «Городской закат»</h2>
+        <p class="author">Автор: Анна Смирнова</p>
+        <p>Панно выполнено в технике мозаики из цветного стекла. Работа передаёт вечерний свет над крышами города.</p>
+    </article>
+
+    <article class="work-card">
+        <img src="{{ url_for('static', filename='img/work2.jpg') }}" alt="Керамика «Чайный сервиз»">
+        <h2>Керамика «Чайный сервиз»</h2>
+        <p class="author">Автор: Дмитрий Козлов</p>
+        <p>Сервиз создан на гончарном круге и расписан вручную кобальтом. Поверхность покрыта прозрачной глазурью.</p>
+    </article>
+
+    <article class="work-card">
+        <img src="{{ url_for('static', filename='img/work3.jpg') }}" alt="Скульптура «Сон лисёнка»">
+        <h2>Скульптура «Сон лисёнка»</h2>
+        <p class="author">Автор: Мария Иванова</p>
+        <p>Фигурка вылеплена из полимерной глины и тонирована сухой пастелью. Идея навеяна осенними прогулками в парке.</p>
+    </article>
+
+    <article class="work-card">
+        <img src="{{ url_for('static', filename='img/work4.jpg') }}" alt="Коллаж «Времена года»">
+        <h2>Коллаж «Времена года»</h2>
+        <p class="author">Автор: Ольга Петрова</p>
+        <p>Работа собрана из засушенных растений и акварельных набросков. Коллаж показывает смену сезонов через цвет.</p>
+        <a class="btn" href="{{ url_for('work') }}">Подробнее</a>
+    </article>
+</section>
+{% endblock %}
